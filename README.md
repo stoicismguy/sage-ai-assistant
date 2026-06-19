@@ -29,9 +29,7 @@ Forget manual calendar entry — just tell Sage what you need to do (via text or
 <br>
 
 <div align="center">
-  <img src="screenshots/1.png" width="100%" alt="Sage App Interface - Part 1" />
-  <br><br>
-  <img src="screenshots/2.png" width="100%" alt="Sage App Interface - Part 2" />
+  <img src="screenshots/showcase.png" width="100%" alt="Sage App Interface Showcase" />
 </div>
 
 <br>
